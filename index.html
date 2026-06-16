@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inkwell - Your Local Independent Bookstore</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="logo">
+        <span class="logo-icon">📚</span>
+        <span class="logo-text">Inkwell</span>
+      </div>
+      <nav class="nav">
+        <a href="#loyalty">Loyalty</a>
+        <a href="#books">Books</a>
+        <a href="#locations">Locations</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container hero-container">
+        <div class="hero-content">
+          <p class="hero-eyebrow">Christmas at Inkwell</p>
+          <h1 class="hero-title">Turn every page into a reward</h1>
+          <p class="hero-subtitle">Join Inkwell's new digital loyalty program, get personalized book recommendations, and be the first to know about holiday events.</p>
+          <form class="hero-form" id="signupForm">
+            <input type="email" id="email" placeholder="Your email address" required class="email-input">
+            <button type="submit" class="cta-button">Join the List</button>
+          </form>
+          <p id="successMessage" class="success-message" style="display:none;">Welcome to Inkwell! Check your inbox soon.</p>
+        </div>
+        <div class="hero-image">
+          <div class="book-stack">
+            <div class="book book-1"></div>
+            <div class="book book-2"></div>
+            <div class="book book-3"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="loyalty" class="section loyalty-section">
+      <div class="container">
+        <h2 class="section-title">From Paper Stamps to Digital Points</h2>
+        <p class="section-subtitle">We're bringing our beloved loyalty program into the digital age—no more lost stamp cards!</p>
+        <div class="loyalty-grid">
+          <div class="loyalty-card">
+            <div class="card-icon">🎁</div>
+            <h3>Earn Points</h3>
+            <p>1 point for every €1 spent. 100 points = €5 store credit.</p>
+          </div>
+          <div class="loyalty-card">
+            <div class="card-icon">🎄</div>
+            <h3>Holiday Bonus</h3>
+            <p>Sign up before Christmas and get 50 bonus points instantly!</p>
+          </div>
+          <div class="loyalty-card">
+            <div class="card-icon">💌</div>
+            <h3>Exclusive Events</h3>
+            <p>Members get early access to author readings and holiday sales.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="books" class="section books-section">
+      <div class="container">
+        <h2 class="section-title">This Christmas's Curated Picks</h2>
+        <p class="section-subtitle">Our booksellers' favorite gifts for everyone on your list</p>
+        <div class="books-grid">
+          <div class="book-card">
+            <div class="book-cover" style="background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);"></div>
+            <h3>The Holiday Heart</h3>
+            <p class="book-author">by Clara Winters</p>
+          </div>
+          <div class="book-card">
+            <div class="book-cover" style="background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);"></div>
+            <h3>Winter Poems</h3>
+            <p class="book-author">Collected Edition</p>
+          </div>
+          <div class="book-card">
+            <div class="book-cover" style="background: linear-gradient(135deg, #4facfe 0%, #00f2fe 100%);"></div>
+            <h3>Mountain Mystery</h3>
+            <p class="book-author">by Jake Frost</p>
+          </div>
+          <div class="book-card">
+            <div class="book-cover" style="background: linear-gradient(135deg, #43e97b 0%, #38f9d7 100%);"></div>
+            <h3>Cookie Recipes</h3>
+            <p class="book-author">by Grandma Mae</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="locations" class="section locations-section">
+      <div class="container">
+        <h2 class="section-title">Visit Us This Christmas</h2>
+        <p class="section-subtitle">9 locations to serve you, all decorated for the holidays</p>
+        <div class="locations-grid">
+          <div class="location-card">
+            <h4>Downtown</h4>
+            <p>123 Main St</p>
+            <p>Mon-Sat: 9am-8pm, Sun: 10am-6pm</p>
+          </div>
+          <div class="location-card">
+            <h4>Westside</h4>
+            <p>456 Oak Ave</p>
+            <p>Mon-Sat: 10am-7pm, Sun: 11am-5pm</p>
+          </div>
+          <div class="location-card">
+            <h4>North Quarter</h4>
+            <p>789 Pine Rd</p>
+            <p>Mon-Sat: 9am-9pm, Sun: 10am-7pm</p>
+          </div>
+          <div class="location-card">
+            <h4>East End</h4>
+            <p>321 Elm St</p>
+            <p>Mon-Sat: 10am-8pm, Sun: 11am-6pm</p>
+          </div>
+          <div class="location-card">
+            <h4>Southside Plaza</h4>
+            <p>654 Maple Dr</p>
+            <p>Mon-Sat: 9am-8pm, Sun: 10am-6pm</p>
+          </div>
+          <div class="location-card">
+            <h4>Harbor View</h4>
+            <p>987 Water St</p>
+            <p>Mon-Sat: 10am-7pm, Sun: 11am-5pm</p>
+          </div>
+          <div class="location-card">
+            <h4>University District</h4>
+            <p>147 College Way</p>
+            <p>Mon-Sat: 9am-10pm, Sun: 10am-8pm</p>
+          </div>
+          <div class="location-card">
+            <h4>Riverside</h4>
+            <p>258 River Rd</p>
+            <p>Mon-Sat: 10am-8pm, Sun: 11am-6pm</p>
+          </div>
+          <div class="location-card">
+            <h4>Uptown</h4>
+            <p>369 High St</p>
+            <p>Mon-Sat: 9am-9pm, Sun: 10am-7pm</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-container">
+      <div class="footer-logo">
+        <span class="logo-icon">📚</span>
+        <span class="logo-text">Inkwell</span>
+      </div>
+      <div class="social-links">
+        <a href="#" class="social-link">Instagram</a>
+        <a href="#" class="social-link">TikTok</a>
+        <a href="#" class="social-link">Facebook</a>
+      </div>
+      <p class="copyright">© 2024 Inkwell Bookstores. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
